@@ -10,7 +10,7 @@ func main(){
 		fmt.Println("Start of the week")
 	case "Friday":
 		fmt.Println("End of the week")
-	case "Saturday", "Sunday":	
+	case "Saturday", 
 		fmt.Println("Weekend!")
 	default:
 		fmt.Println("Midweek days")
